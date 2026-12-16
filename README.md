@@ -59,7 +59,7 @@ Some products were generating negative profit margins despite being sold in cons
 
 Furniture Tables and Bookcases were particularly concerning, while Technology Machines generated only a marginal profit despite relatively high discounting.
 
-### Which Products Were Performing Well?
+### Which Sub-Categories Were Performing Well?
 
 I also identified sub-categories with profit margins above 2%.
 
@@ -400,7 +400,6 @@ Throughout this project, I applied the following SQL concepts:
 - GROUP BY and HAVING
 - INNER JOIN and multi-table joins
 - Aggregate functions (SUM, AVG, COUNT)
-- Subqueries
 - Date functions (YEAR, MONTH, DAYOFWEEK, DAYNAME)
 - Data formatting and rounding
 - Profit margin calculations
