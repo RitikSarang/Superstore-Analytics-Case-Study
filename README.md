@@ -412,13 +412,17 @@ Throughout this project, I applied the following SQL concepts:
 ```text
 Superstore-Sales-Analysis/
 │
-├── SQL/
-│   ├── business_questions.sql
-│   ├── regional_analysis.sql
-│   ├── profitability_analysis.sql
-│   └── sales_trend_analysis.sql
+├── datasets/
+│   ├── customers.csv
+│   ├── geography.csv
+│   ├── orders.csv
+│   ├── products.csv
+│   ├── sales.csv
 │
-├── Screenshots/
+├── model/
+│
+├── Script/
+│   ├── sql_scripts.sql
 │
 └── README.md
 ```
